@@ -1,0 +1,21 @@
+
+[
+  {
+    "question": "How many annual leave days are provided?",
+    "expected_answer": "20 days",
+    "expected_source": "employee_policy.pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "Who approves employee leave?",
+    "expected_answer": "The manager",
+    "expected_source": "employee_policy.pdf",
+    "expected_page": 5
+  },
+  {
+    "question": "What is the company's remote work policy?",
+    "expected_answer": "Refer to the remote work policy",
+    "expected_source": "remote_work.pdf",
+    "expected_page": 2
+  }
+]

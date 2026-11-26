@@ -1,0 +1,10 @@
+
+streamlit
+pymupdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+groq
+python-dotenv
+scikit-learn
